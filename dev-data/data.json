@@ -1,0 +1,57 @@
+[
+  {
+    "id": 0,
+    "productName": "Abacates Frescos",
+    "image": "🥑",
+    "from": "Espanha",
+    "nutrients": "Vitamina B, Vitamina K",
+    "quantity": "4 🥑",
+    "price": "6.50",
+    "organic": true,
+    "description": "Mm abacate maduro cede a uma leve pressão quando segurado na palma da mão e apertado. A fruta não é doce, mas possui um sabor distinto e sutil, com uma textura suave. O abacate é popular na culinária vegetariana como um substituto para carnes em sanduíches e saladas devido ao seu alto teor de gordura. Geralmente, o abacate é servido cru, embora algumas variedades, incluindo a comum 'hass', possam ser cozidas por um curto período sem se tornarem amargas. Ele é utilizado como base para o molho mexicano conhecido como guacamole, bem como para passar em tortilhas de milho ou torradas, servido com especiarias."
+  },
+  {
+    "id": 1,
+    "productName": "Queijo de Cabra e Ovelha",
+    "image": "🧀",
+    "from": "Portugal",
+    "nutrients": "Vitamina A, Cálcio",
+    "quantity": "250g",
+    "price": "5.00",
+    "organic": false,
+    "description": "Cremoso e de sabor distinto, o queijo de cabra é um produto lácteo apreciado em todo o mundo. O queijo de cabra vem em uma grande variedade de sabores e texturas, desde queijos frescos macios e fáceis de espalhar até queijos maturados salgados e esfarelados. Embora seja feito usando o mesmo processo de coagulação e separação que o queijo feito de leite de vaca, o queijo de cabra difere no conteúdo nutricional."
+  },
+  {
+    "id": 2,
+    "productName": "Brócolis Apolo",
+    "image": "🥦",
+    "from": "Portugal",
+    "nutrients": "Vitamina C, Vitamina K",
+    "quantity": "3 🥦",
+    "price": "5.50",
+    "organic": true,
+    "description": "Brócolis é conhecido por ser um vegetal robusto e saboroso, rico em dezenas de nutrientes. Diz-se que ele possui o maior impacto nutricional de qualquer vegetal. Quando pensamos em vegetais verdes para incluir em nossa dieta, o brócolis é um dos primeiros vegetais que nos vêm à mente. O brócolis é um vegetal crucífero e faz parte da família do repolho, que inclui vegetais como a couve-de-bruxelas e a couve. Embora os sabores sejam diferentes, o brócolis e esses outros vegetais são da mesma família."
+  },
+  {
+    "id": 3,
+    "productName": "Cenourinhas",
+    "image": "🥕",
+    "from": "França",
+    "nutrients": "Vitamina A, Vitamina K",
+    "quantity": "20 🥕",
+    "price": "3.00",
+    "organic": true,
+    "description": "A cenoura é um vegetal de raiz que é frequentemente considerado o alimento saudável perfeito. Ela é crocante, saborosa e altamente nutritiva. As cenouras são uma fonte particularmente boa de betacaroteno, fibra, vitamina K, potássio e antioxidantes. As cenouras têm uma série de benefícios para a saúde. Elas são um alimento favorável à perda de peso e têm sido associadas a níveis mais baixos de colesterol e à melhoria da saúde ocular."
+  },
+  {
+    "id": 4,
+    "productName": "Milho Doce",
+    "image": "🌽",
+    "from": "Alemanha",
+    "nutrients": "Vitamina C, Magnésio",
+    "quantity": "2 🌽",
+    "price": "2.00",
+    "organic": false,
+    "description": "Também conhecido como 'maize', o milho é um dos grãos de cereais mais populares do mundo. Pipoca e milho doce são variedades comumente comidas, mas produtos de milho refinado também são amplamente consumidos, frequentemente como ingredientes em alimentos. Estes incluem tortilhas, salgadinhos de tortilha, polenta, fubá, farinha de milho, xarope de milho e óleo de milho. O milho integral é tão saudável quanto qualquer grão de cereal, rico em fibras e muitas vitaminas, minerais e antioxidantes."
+  }
+]
